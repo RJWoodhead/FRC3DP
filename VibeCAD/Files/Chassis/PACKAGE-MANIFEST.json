@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-13",
+  "scope": "Documentation only; native Fusion archive pending user export and import verification",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 9080,
+      "sha256": "a1c15db44aca16aad341dac29d3cb5470b298d4ac240bc6e7d431bd84eab82d3"
+    },
+    {
+      "path": "CAPABILITIES.md",
+      "bytes": 5848,
+      "sha256": "7b0f78dafd3152a9b7043c10f1f372ed630700f70a7df72eaa35e631323af0a5"
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 40889,
+      "sha256": "ca13d3c9a174d035ac6c741cea010422da9faf2c9183c45dc40e9ec87a8d05b2"
+    },
+    {
+      "path": "EXPORT-AND-IMPORT.md",
+      "bytes": 5256,
+      "sha256": "4e924fa20b8dca0d2d744c7e6ce34e7c7da6dddee1eb0916f61fc70e1503e31e"
+    },
+    {
+      "path": "Guides/SOCRATIC-CHASSIS-SESSION.md",
+      "bytes": 18362,
+      "sha256": "5b200ae5197eb4f777fc10a04b74cc5b85b01cdf8e22731987a1a58ea5a937c1"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 7496,
+      "sha256": "251e8550fd6b5c14b53a8567f0e427cc890394434101400babb1bc0c3149048b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1879,
+      "sha256": "7726353947ef3c2c565e46b4704ca9a839901eb03eeef347e909ffe410b4d376"
+    },
+    {
+      "path": "REQUIREMENTS.md",
+      "bytes": 8927,
+      "sha256": "b47bd405feb95fecca0ec167f3604a6153a3c761884e2d2eddeb9f7164693961"
+    },
+    {
+      "path": "References/README.md",
+      "bytes": 1842,
+      "sha256": "afaf66860c7b44e3b06686e86bab2a3ecf1fffbc7de5fb60ee2dfb816b0ae06c"
+    },
+    {
+      "path": "SHOP.md",
+      "bytes": 2966,
+      "sha256": "84a0a2ae3e6342ec53a75a4f394092ef98a3f937b20a92f21a01dd4bbde12523"
+    },
+    {
+      "path": "SNAPSHOT-PROVENANCE.json",
+      "bytes": 1029,
+      "sha256": "4ba3d4b80211b903e2180bee9d99f2619c193a779775d27be39b5f9bc75b68e2"
+    },
+    {
+      "path": "STANDARDS.md",
+      "bytes": 10971,
+      "sha256": "67222c5bd7b5b70b6d48b20d9eabc48afd7cf0715f59f888544158e05e35459a"
+    },
+    {
+      "path": "STATUS.md",
+      "bytes": 20446,
+      "sha256": "06879a6f4a82d17c57e984e3cf4bcfbd70fe69b012a5435c95ad7f8c89bc0778"
+    }
+  ]
+}

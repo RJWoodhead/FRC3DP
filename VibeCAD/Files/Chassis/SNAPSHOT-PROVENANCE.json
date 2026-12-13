@@ -1,0 +1,30 @@
+{
+  "snapshot_date": "2026-12-13",
+  "purpose": "Local guidance snapshots; archive identity pending user export",
+  "files": [
+    {
+      "source": "AGENTS.md",
+      "source_sha256": "a11ddd0e7aca58ffa67c8939f96c8be60cab3fe88e4ac7458a1e0038a10a5e75",
+      "destination": "AGENTS.md",
+      "adaptation": "dated header; AGENTS paths/scope adapted for existing standalone project"
+    },
+    {
+      "source": "SHOP.md",
+      "source_sha256": "855f0f1fdada98b2991d4b282956a8edcac4a0140f4ecb02b5cdd0463b3ab9f8",
+      "destination": "SHOP.md",
+      "adaptation": "dated header only"
+    },
+    {
+      "source": "STANDARDS.md",
+      "source_sha256": "1522b0f1380212bd224bcc30e21bedf2b68d49d46c5c35b0597e58f3809862fe",
+      "destination": "STANDARDS.md",
+      "adaptation": "dated header only"
+    },
+    {
+      "source": "CAPABILITIES.md",
+      "source_sha256": "26ecf991fbf1eeb2dd87841cd4849cd2a60ce1f806162f865dfd3d7fc8f186ba",
+      "destination": "CAPABILITIES.md",
+      "adaptation": "dated header only"
+    }
+  ]
+}

@@ -16,6 +16,14 @@ Your comments, suggestions (both for improvements and for new mechanisms to deve
 
 # Latest Additions
 
+[![](VibeCAD/Images/Chassis2.jpg)](VibeCAD/VibeCAD.md)
+
+[Vibe-CAD](VibeCAD/VibeCAD.md) - Experiments with using AI to do CAD designs. First entry is a parametric FRC chassis.
+
+[![](Shooters/Images/Compact2.jpg)](Shooters/Shooters.md)
+
+[Compact Turreted Shooters](Shooters/Shooters.md) - two sizes of shooters with turrets.
+
 [![](BeltInTube/Images/Team.jpg)](BeltInTube/BeltInTube.md)
 
 [Belt In Tube Elevator](BeltInTube/BeltInTube.md) - a parametric belt-in-tube elevator designed to be as easy to manufacture as possible.
