@@ -20,6 +20,8 @@ The elevator can be resized using Fusion Parameters. The minimum width (outside 
 
 The minimum carriage height is 6.5". This can be squeezed down to 5.5" by using the compact variant of the Carriage Rail Belt Tensioner (more details below).
 
+It is important to set your stage lengths to maximize the overlap between the Outer and Inner stages when at full extension. In other words, make the Outer stage as long as possible while still remaining within start-of-match size limits when the elevator is fully retracted. The further down the Outer stage rails you can place the Inner stage endstops, the sturdier your elevator will be.
+
 # Design Variants
 
 If you have access to more advanced tools like a CNC router, you may wish to explore variants to the design. For example, many teams like to use a custom "[" bracket as the Top Rail that connects the side rails of a stage.  The [SDS Elevator Bearing Blocks](https://www.swervedrivespecialties.com/products/billet-elevator-bearing-block) page has some example configurations that show how these might be assembled.
@@ -158,7 +160,7 @@ Note: if you are going to be using constant force springs, do not install the cu
 
 ![](Images/IMG_3883.jpeg)
 
-When correctly assembled, belts can be threaded from the outside of the Inner Stage at the bottom, around the 15T Idler, up through the Rail, around the untoothed Idler, and out of the tube to the inside. More about how to do that later...
+When correctly assembled, belts can be threaded from the outside of the Inner Stage at the bottom, around the untoothed Idler, up through the Rail, around the 15T Idler, and out of the tube to the inside. More about how to do that later...
 
 ![](Images/IMG_3186.jpeg)
 
@@ -172,7 +174,7 @@ When everything is perfect, if you are using the custom gussets any remaining ho
 
 The Outer Stage is the most complicated assembly. In our case, we made the base tube 28" wide to match our standard drive chassis, but made the actual elevator as compact as possible. This means that the actual components that drive and guide the belt are deep inside the 2x2" base tube.
 
-The base tube has numerous holes for shafts, belt passage, and access for belt threading. Each side has unique features, so consult the drawings carefully. The only new process is using a 1 1/4" hole saw to cut the mounting holes for the Thunderhex bearings used in the drive shafts. Alternately, you can drill holes big enough for the hex shaft and mount the bearings in 1.125" bearing mount plates such as the [WCP-0476](https://wcproducts.com/collections/systems-structure/products/bearing-mounts-retention-plates), which can be riveted to the outside of the 1x2 tube
+The base tube has numerous holes for shafts, belt passage, and access for belt threading. Each side has unique features, so consult the drawings carefully. The only new process is using a 1 1/8" hole saw to cut the mounting holes for the Thunderhex bearings used in the drive shafts. Alternately, you can drill holes big enough for the hex shaft and mount the bearings in 1.125" bearing mount plates such as the [WCP-0476](https://wcproducts.com/collections/systems-structure/products/bearing-mounts-retention-plates), which can be riveted to the outside of the 1x2 tube
 
 *Note*: Based on our experience testing the threading of the belts, there have been some design changes to the printed parts and hole placement/size, but these do not affect the overall process described below.
 
@@ -417,7 +419,7 @@ Run the Elevator up and down by hand a few times to confirm that everything is r
 
 ## It's good to relax from time to time...
 
-It's a good idea to remove the Tensioner bolts any time the Elevator isn't in use (ie: overnight at competitions) and store it with the Carriage in a random position. This will help prevent the belt from developing kinks.
+It's a good idea to remove the Tensioner bolts any time the Elevator isn't in use (ie: overnight at competitions) and store it with the Carriage in a random position. This will help prevent the belt from developing kinks. Before removing tension on the belts, lock the elevator in the fully-retracted position. I use a simple C-clamp between the carriage and 2x2 base tube.
 
 # Optional Constant Force Springs
 
@@ -425,11 +427,9 @@ Some applications may benefit from adding constant force springs to offset some 
 
 WARNING: always wear sturdy workgloves when handling constant force springs -- those edges can you give the Mother of All Papercuts.
 
-You can determine the weight of the carriage and carriage + inner stage using scales.
+You can determine the weight of the carriage and carriage + inner stage using scales, but you will have to do some math if the elevator is tilted at an angle from the vertical! And you thought you'd never need that boring Trigonometry...
 
 ![](Images/IMG_3741.jpeg)
-
-For each pair of constant force springs you can get away with a total pulling force that is slightly above the weight because of the effect of friction of from belts, motors and gearboxes. As long as nothing moves when the elevator is in its final orientation, it'll be OK, though you'll definitely have to clamp things in place when it's lying flat.
 
 In the Internal 2-Stage Elevator Center Drive Fusion document you can adjust parameters that define the sizes of the constant force springs; in our case, we ended up with 1" wide springs connecting the outer and inner stages, and 3/4" springs between the inner stage and carriage. The CROSSBAR_OFFSET parameter must be >= the sum of these widths plus 1/4" in order for everything to fit.
 
