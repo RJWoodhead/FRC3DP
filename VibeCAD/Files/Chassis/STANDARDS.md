@@ -56,6 +56,12 @@ The relative importance of these priorities may change depending on the applicat
 - Add lead-in chamfers around insertion ends where they help parts enter mating openings. Use edge chamfers where appropriate for handling and printing; do not automatically chamfer every edge or reduce critical bearing/contact surfaces or thin walls.
 - Fit-specific corner relief may use a different size to clear the mating part's internal corners. Record departures from the default in the project design notes.
 
+### 3D-print export format
+
+- User preference, confirmed 2026-12-24: prefer **3MF (.3mf)** over STL for printable parts and fabrication guides. Use STL only when a downstream tool explicitly requires it.
+- Keep native Fusion designs and their editable feature history as the master. Share a full Fusion archive when distributing a design; export fresh print meshes from the intended component or body as needed.
+- In Fusion, use **Save As Mesh → 3MF**, explicitly select millimeter units, and check the exported dimensions and print orientation in the slicer. Export separate physical parts separately unless a combined file is intentional.
+
 ### Printed-part load paths and material selection
 
 - Team preference, confirmed 2026-12-12: use printed parts primarily as guides, locators and assembly jigs; route primary structural loads through metal parts wherever practical.

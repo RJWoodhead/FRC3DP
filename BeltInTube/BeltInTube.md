@@ -44,6 +44,8 @@ Whenever possible, threaded holes are modeled so the threads will be printed. Ho
 
 These parts also include printable tube cutting and drilling guides (removed at the end of the timelines, just back up and export the relevant bodies).
 
+Also available in the project is a variant of the Rail Idler, the Reinforced Rail Idler, which includes aluminum inserts to provide additional support for the Idler axles. They are probably overkill, but are there in case your paranoia overwhelms you. Manufacturing guide is available [here](Reinforcement%20Insert%20Fabrication.md).
+
 # Inner Carriage Construction
 
 The central carriage consists of a top bar, a bottom bar, and two side bars that are mirrors of each other (however, they are symmetric so they can be made identically and just rotated). All tubes are [West Coast Products 2x1 perforated tubing](https://wcproducts.com/collections/featured-products/products/punched-tubing) (which has 10-32 bolt holes on a 1/2" grid).
